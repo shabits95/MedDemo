@@ -1,0 +1,43 @@
+﻿using MyApp.Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging;
+
+namespace MyApp.Infrastructure.Data
+{
+    /// <summary>
+    /// Another way to seed data using DbContext
+    /// </summary>
+    public class AppDbContextInitializer
+    {
+        private readonly AppDBContext _context;
+        private readonly ILogger _logger;
+
+        public AppDbContextInitializer(AppDBContext context, ILoggerFactory logger)
+        {
+            _context = context;
+            _logger = logger.CreateLogger<AppDbContextInitializer>();
+        }
+
+        public async Task InitializeAsync()
+        {
+            try
+            {
+                await _context.Database.MigrateAsync();
+                await SeedPharmacy();
+            }
+            catch (Exception exception)
+            {
+                _logger.LogError("Migration error {exception}", exception);
+                throw;
+            }
+        }
+
+        public async Task SeedPharmacy()
+        {
+            // Add pharmacy seeding logic here if needed
+            // Example:
+            // await _context.Pharmacies.AddRangeAsync(new List<Pharmacy> { ... });
+            // await _context.SaveChangesAsync();
+        }
+    }
+}

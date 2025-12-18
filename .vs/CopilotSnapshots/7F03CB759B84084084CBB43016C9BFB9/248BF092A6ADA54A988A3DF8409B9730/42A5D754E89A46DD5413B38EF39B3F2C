@@ -1,0 +1,75 @@
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using MyApp.Domain.Entities;
+
+namespace MyApp.Infrastructure.Data
+{
+
+    public static class ModelBuilderExtension
+    {
+        public static void Seed(this ModelBuilder modelBuilder)
+        {
+            //var hashed = new PasswordHasher<ApplicationUser>();
+            //modelBuilder.Entity<ApplicationUser>().HasData(new ApplicationUser
+            //{
+            //    Id = adminId,
+            //    UserName = "admin",
+            //    NormalizedUserName = "admin",
+            //    Email = "admin@gmail.com",
+            //    NormalizedEmail = "ADMIN@GMAIL.COM",
+            //    EmailConfirmed = true,
+            //    PasswordHash = hashed.HashPassword(null, "P@ssw0rd"),
+            //    SecurityStamp = string.Empty,
+            //    Name = "Admin 1",
+            //});
+
+            modelBuilder.Entity<Medicine>().HasData(
+                        new Medicine
+                        {
+                            Id = 1,
+                            Title = "Paracetamol",
+                            Description = "Used to treat pain and fever.",
+                            Price = 5.99,
+                            Manufacturer = "PharmaCorp",
+                            ExpiryDate = new DateTime(2025, 12, 31)
+                        },
+                        new Medicine
+                        {
+                            Id = 2,
+                            Title = "Ibuprofen",
+                            Description = "Nonsteroidal anti-inflammatory drug (NSAID).",
+                            Price = 7.49,
+                            Manufacturer = "HealthMeds",
+                            ExpiryDate = new DateTime(2026, 6, 30)
+                        },
+                        new Medicine
+                        {
+                            Id = 3,
+                            Title = "Amoxicillin",
+                            Description = "Antibiotic used to treat bacterial infections.",
+                            Price = 12.00,
+                            Manufacturer = "BioPharma",
+                            ExpiryDate = new DateTime(2025, 3, 15)
+                        },
+                        new Medicine
+                        {
+                            Id = 4,
+                            Title = "Cetirizine",
+                            Description = "Antihistamine for allergy relief.",
+                            Price = 4.25,
+                            Manufacturer = "AllergyFree",
+                            ExpiryDate = new DateTime(2024, 11, 1)
+                        },
+                        new Medicine
+                        {
+                            Id = 5,
+                            Title = "Metformin",
+                            Description = "Used to treat type 2 diabetes.",
+                            Price = 9.99,
+                            Manufacturer = "Diabetix",
+                            ExpiryDate = new DateTime(2027, 8, 20)
+                        }
+                    );
+        }
+    }
+}

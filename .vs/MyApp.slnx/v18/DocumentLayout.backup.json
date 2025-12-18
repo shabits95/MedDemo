@@ -1,0 +1,1227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\PROJECT\\PERSONAL\\MedDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\hostingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\hostingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\healthcheckextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\healthcheckextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\constants\\errorrespondcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\constants\\errorrespondcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\compressionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\compressionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\enums\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\enums\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\corsextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\corsextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\authenticationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\authenticationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\mvcextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\mvcextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\middleware\\healthcheckiprestrictionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\middleware\\healthcheckiprestrictionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\middleware\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\middleware\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\middleware\\performancemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\middleware\\performancemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\dto\\errors\\errorproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\dto\\errors\\errorproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\dto\\errors\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\dto\\errors\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\schemafilter\\healthchecksfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\schemafilter\\healthchecksfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\swaggerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\swaggerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\repositories\\common\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\common\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\repositories\\common\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\common\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\extensions\\httpclientextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\extensions\\httpclientextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\repositories\\medicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\medicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\irepositories\\imedicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\irepositories\\imedicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\utilities\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\utilities\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\appdbcontextinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\exceptions\\authidentityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\exceptions\\authidentityexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\diconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\exceptions\\userfriendlyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\exceptions\\userfriendlyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\utilities\\errors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\utilities\\errors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\common\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\common\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\schemafilter\\enumschemafilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\schemafilter\\enumschemafilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\asyncbus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\asyncbus\\rabbitmqbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\filters\\validatemodelfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\filters\\validatemodelfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\common\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\common\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\interfaces\\common\\icurrenttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\interfaces\\common\\icurrenttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\nulltodefaultconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\nulltodefaultconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\jsondatetimeoffsetconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\jsondatetimeoffsetconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\decimalprecisionconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\decimalprecisionconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\cookieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\cookieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\constants\\authidentityerrormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\constants\\authidentityerrormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\constants\\healthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\constants\\healthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\constants\\usererrormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\constants\\usererrormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\constants\\errormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\constants\\errormessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\exceptions\\userexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\exceptions\\userexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\exceptions\\transactionexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\exceptions\\transactionexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\exceptions\\programexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\exceptions\\programexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\utilities\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\utilities\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\enums\\mediatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\enums\\mediatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\myapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\myapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\dto\\errors\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\dto\\errors\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\dto\\tokenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\dto\\tokenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|f:\\project\\personal\\meddemo\\myapp.application\\dto\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D6BF91-5D89-D85B-37A7-38C197CD11CA}|MyApp.Application\\MyApp.Application.csproj|solutionrelative:myapp.application\\dto\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\myapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\myapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\myapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\myapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|f:\\project\\personal\\meddemo\\myapp.webapi\\myapp.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F03E5BB-7DEF-23A7-4DA0-9F74D8399309}|MyApp.WebAPI\\MyApp.WebAPI.csproj|solutionrelative:myapp.webapi\\myapp.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\bus\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionMiddlewareExtensions.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAWwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:55:54.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HostingExtensions.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HostingExtensions.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\HostingExtensions.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HostingExtensions.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\HostingExtensions.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:57:13.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HealthCheckExtensions.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HealthCheckExtensions.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\HealthCheckExtensions.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HealthCheckExtensions.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\HealthCheckExtensions.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAawDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:51:19.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DIConfiguration.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\DIConfiguration.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\DIConfiguration.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\DIConfiguration.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\DIConfiguration.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAIAwwK8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:21:26.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAowAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T04:18:20.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorRespondCode.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\ErrorRespondCode.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Constants\\ErrorRespondCode.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\ErrorRespondCode.cs",
+              "RelativeToolTip": "MyApp.Domain\\Constants\\ErrorRespondCode.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:00:16.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CompressionExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\CompressionExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\CompressionExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\CompressionExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\CompressionExtension.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:59:18.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorCode.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Enums\\ErrorCode.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Enums\\ErrorCode.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Enums\\ErrorCode.cs",
+              "RelativeToolTip": "MyApp.Domain\\Enums\\ErrorCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:59:13.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Dockerfile",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Dockerfile",
+              "RelativeToolTip": "MyApp.WebAPI\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T11:22:39.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MyApp.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T11:57:38.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthenticationExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\AuthenticationExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\AuthenticationExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\AuthenticationExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\AuthenticationExtension.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAhwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:59:00.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CorsExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\CorsExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\CorsExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\CorsExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\CorsExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:59:21.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MvcExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\MvcExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\MvcExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\MvcExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\MvcExtension.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAEsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:06:26.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HealthCheckIPRestrictionMiddleware.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\HealthCheckIPRestrictionMiddleware.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Middleware\\HealthCheckIPRestrictionMiddleware.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\HealthCheckIPRestrictionMiddleware.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Middleware\\HealthCheckIPRestrictionMiddleware.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:17:57.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Program.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Program.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:21:48.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Middleware\\LoggingMiddleware.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\LoggingMiddleware.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Middleware\\LoggingMiddleware.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:53:27.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PerformanceMiddleware.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\PerformanceMiddleware.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Middleware\\PerformanceMiddleware.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Middleware\\PerformanceMiddleware.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Middleware\\PerformanceMiddleware.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:13:27.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorProperty.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\ErrorProperty.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTO\\Errors\\ErrorProperty.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\ErrorProperty.cs",
+              "RelativeToolTip": "MyApp.Application\\DTO\\Errors\\ErrorProperty.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:04:51.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\Error.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTO\\Errors\\Error.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\Error.cs",
+              "RelativeToolTip": "MyApp.Application\\DTO\\Errors\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:04:49.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HealthChecksFilter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\SchemaFilter\\HealthChecksFilter.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\SchemaFilter\\HealthChecksFilter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\SchemaFilter\\HealthChecksFilter.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\SchemaFilter\\HealthChecksFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:13:26.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DIConfiguration.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DIConfiguration.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DIConfiguration.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DIConfiguration.cs",
+              "RelativeToolTip": "MyApp.Application\\DIConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:53:56.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SwaggerExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\SwaggerExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\SwaggerExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\SwaggerExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\SwaggerExtension.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAADUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:38:15.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\appsettings.Development.json",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "MyApp.WebAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T11:38:32.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DIConfiguration.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\DIConfiguration.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\DIConfiguration.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\DIConfiguration.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\DIConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:21:55.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\Common\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Repositories\\Common\\UnitOfWork.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\Common\\UnitOfWork.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Repositories\\Common\\UnitOfWork.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:47:37.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LogHelper.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\LogHelper.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\LogHelper.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\LogHelper.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\LogHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:11:18.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\Common\\IUnitOfWork.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\IUnitOfWork.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\Common\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:08:13.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\Common\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Repositories\\Common\\GenericRepository.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\Common\\GenericRepository.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Repositories\\Common\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:55:32.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HttpClientExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HttpClientExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Extensions\\HttpClientExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Extensions\\HttpClientExtension.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Extensions\\HttpClientExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:16:32.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MedicineRepository.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\MedicineRepository.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Repositories\\MedicineRepository.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Repositories\\MedicineRepository.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Repositories\\MedicineRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:39:16.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Utilities\\TokenService.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Utilities\\TokenService.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Utilities\\TokenService.cs",
+              "RelativeToolTip": "MyApp.Application\\Utilities\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:52:36.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IMedicineRepository.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\IRepositories\\IMedicineRepository.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\IRepositories\\IMedicineRepository.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\IRepositories\\IMedicineRepository.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\IRepositories\\IMedicineRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:42:32.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\appsettings.json",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\appsettings.json",
+              "RelativeToolTip": "MyApp.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T09:54:05.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ModelBuilderExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:26:53.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppDbContextInitializer.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDbContextInitializer.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\AppDbContextInitializer.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDbContextInitializer.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\AppDbContextInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:02:40.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:34:49.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuthIdentityException.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\AuthIdentityException.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Exceptions\\AuthIdentityException.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\AuthIdentityException.cs",
+              "RelativeToolTip": "MyApp.Application\\Exceptions\\AuthIdentityException.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwCgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:56:30.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:31:12.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:37:24.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DIConfiguration.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\DIConfiguration.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\DIConfiguration.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\DIConfiguration.cs",
+              "RelativeToolTip": "MyApp.Domain\\DIConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:29:47.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserFriendlyException.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\UserFriendlyException.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Exceptions\\UserFriendlyException.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\UserFriendlyException.cs",
+              "RelativeToolTip": "MyApp.Application\\Exceptions\\UserFriendlyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:33:20.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "StringHelper.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\StringHelper.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\StringHelper.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\StringHelper.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\StringHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:11:39.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Errors.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Utilities\\Errors.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Utilities\\Errors.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Utilities\\Errors.cs",
+              "RelativeToolTip": "MyApp.Application\\Utilities\\Errors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:04:21.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\ITokenService.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\Common\\ITokenService.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\ITokenService.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\Common\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:03:46.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RabbitMQBus.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\AsyncBus\\RabbitMQBus.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\AsyncBus\\RabbitMQBus.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\AsyncBus\\RabbitMQBus.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\AsyncBus\\RabbitMQBus.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAewHkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:14:53.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EnumSchemaFilter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\SchemaFilter\\EnumSchemaFilter.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\SchemaFilter\\EnumSchemaFilter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\SchemaFilter\\EnumSchemaFilter.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\SchemaFilter\\EnumSchemaFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:29:03.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ValidateModelFilter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Filters\\ValidateModelFilter.cs",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\Filters\\ValidateModelFilter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\Filters\\ValidateModelFilter.cs",
+              "RelativeToolTip": "MyApp.WebAPI\\Filters\\ValidateModelFilter.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:06:11.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IMailService.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\IMailService.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\Common\\IMailService.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\IMailService.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\Common\\IMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:14:57.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ICurrentTime.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\ICurrentTime.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Interfaces\\Common\\ICurrentTime.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Interfaces\\Common\\ICurrentTime.cs",
+              "RelativeToolTip": "MyApp.Application\\Interfaces\\Common\\ICurrentTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:14:54.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NullToDefaultConverter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\NullToDefaultConverter.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\NullToDefaultConverter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\NullToDefaultConverter.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\NullToDefaultConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:11:27.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "JsonDateTimeOffsetConverter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\JsonDateTimeOffsetConverter.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\JsonDateTimeOffsetConverter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\JsonDateTimeOffsetConverter.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\JsonDateTimeOffsetConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:10:59.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Command.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Commands\\Command.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Commands\\Command.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Commands\\Command.cs",
+              "RelativeToolTip": "MyApp.Domain\\Commands\\Command.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:10:00.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "HealthCheck.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\HealthCheck.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Constants\\HealthCheck.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\HealthCheck.cs",
+              "RelativeToolTip": "MyApp.Domain\\Constants\\HealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:09:18.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AuthIdentityErrorMessage.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\AuthIdentityErrorMessage.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Constants\\AuthIdentityErrorMessage.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\AuthIdentityErrorMessage.cs",
+              "RelativeToolTip": "MyApp.Domain\\Constants\\AuthIdentityErrorMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:07:44.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CookieService.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\CookieService.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\CookieService.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\CookieService.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\CookieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:23:03.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DecimalPrecisionConverter.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\DecimalPrecisionConverter.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\DecimalPrecisionConverter.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\DecimalPrecisionConverter.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\DecimalPrecisionConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:05:30.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserErrorMessage.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\UserErrorMessage.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Constants\\UserErrorMessage.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\UserErrorMessage.cs",
+              "RelativeToolTip": "MyApp.Domain\\Constants\\UserErrorMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:09:25.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UserException.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\UserException.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Exceptions\\UserException.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\UserException.cs",
+              "RelativeToolTip": "MyApp.Application\\Exceptions\\UserException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:57:23.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TransactionException.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\TransactionException.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Exceptions\\TransactionException.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\TransactionException.cs",
+              "RelativeToolTip": "MyApp.Application\\Exceptions\\TransactionException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:57:15.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ProgramException.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\ProgramException.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\Exceptions\\ProgramException.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\Exceptions\\ProgramException.cs",
+              "RelativeToolTip": "MyApp.Application\\Exceptions\\ProgramException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:57:04.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ErrorMessage.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\ErrorMessage.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Constants\\ErrorMessage.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Constants\\ErrorMessage.cs",
+              "RelativeToolTip": "MyApp.Domain\\Constants\\ErrorMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:42:15.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Utilities\\ValidationBehavior.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Utilities\\ValidationBehavior.cs",
+              "RelativeToolTip": "MyApp.Domain\\Utilities\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:52:56.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MediaType.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Enums\\MediaType.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Enums\\MediaType.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Enums\\MediaType.cs",
+              "RelativeToolTip": "MyApp.Domain\\Enums\\MediaType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:20:56.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTO\\Errors\\ErrorResponse.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\Errors\\ErrorResponse.cs",
+              "RelativeToolTip": "MyApp.Application\\DTO\\Errors\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:04:54.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "TokenResult.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\TokenResult.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTO\\TokenResult.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\TokenResult.cs",
+              "RelativeToolTip": "MyApp.Application\\DTO\\TokenResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:04:46.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "BaseModel.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\BaseModel.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTO\\BaseModel.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\DTO\\BaseModel.cs",
+              "RelativeToolTip": "MyApp.Application\\DTO\\BaseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:04:44.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MyApp.Application.csproj",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\MyApp.Application.csproj",
+              "RelativeDocumentMoniker": "MyApp.Application\\MyApp.Application.csproj",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Application\\MyApp.Application.csproj",
+              "RelativeToolTip": "MyApp.Application\\MyApp.Application.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAEBlwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T07:55:47.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "MyApp.Infrastructure.csproj",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\MyApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\MyApp.Infrastructure.csproj",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\MyApp.Infrastructure.csproj",
+              "RelativeToolTip": "MyApp.Infrastructure\\MyApp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T07:55:52.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "IEventBus.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Bus\\IEventBus.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Bus\\IEventBus.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Bus\\IEventBus.cs",
+              "RelativeToolTip": "MyApp.Domain\\Bus\\IEventBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:23:35.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MyApp.WebAPI.csproj",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\MyApp.WebAPI.csproj",
+              "RelativeDocumentMoniker": "MyApp.WebAPI\\MyApp.WebAPI.csproj",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.WebAPI\\MyApp.WebAPI.csproj",
+              "RelativeToolTip": "MyApp.WebAPI\\MyApp.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T11:54:16.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "MyApp.Domain.csproj",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\MyApp.Domain.csproj",
+              "RelativeDocumentMoniker": "MyApp.Domain\\MyApp.Domain.csproj",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\MyApp.Domain.csproj",
+              "RelativeToolTip": "MyApp.Domain\\MyApp.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T15:29:59.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

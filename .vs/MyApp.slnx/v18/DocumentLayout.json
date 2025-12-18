@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\PROJECT\\PERSONAL\\MedDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\configurations\\medicineconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\configurations\\medicineconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|f:\\project\\personal\\meddemo\\myapp.infrastructure\\data\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95F217A-4D05-045B-0843-7F59A85CC609}|MyApp.Infrastructure\\MyApp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\data\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|f:\\project\\personal\\meddemo\\myapp.domain\\entities\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE1E27C1-2257-7554-E586-CB1CEED6D94B}|MyApp.Domain\\MyApp.Domain.csproj|solutionrelative:myapp.domain\\entities\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:20:43.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModelBuilderExtension.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\ModelBuilderExtension.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:14:05.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Entities\\Medicine.cs",
+              "RelativeDocumentMoniker": "MyApp.Domain\\Entities\\Medicine.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Domain\\Entities\\Medicine.cs",
+              "RelativeToolTip": "MyApp.Domain\\Entities\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:12:35.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MedicineConfiguration.cs",
+              "DocumentMoniker": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\Configurations\\MedicineConfiguration.cs",
+              "RelativeDocumentMoniker": "MyApp.Infrastructure\\Data\\Configurations\\MedicineConfiguration.cs",
+              "ToolTip": "F:\\PROJECT\\PERSONAL\\MedDemo\\MyApp.Infrastructure\\Data\\Configurations\\MedicineConfiguration.cs",
+              "RelativeToolTip": "MyApp.Infrastructure\\Data\\Configurations\\MedicineConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:10:58.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
