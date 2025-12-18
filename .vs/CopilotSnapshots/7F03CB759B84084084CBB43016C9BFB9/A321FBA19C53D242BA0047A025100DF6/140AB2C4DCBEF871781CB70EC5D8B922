@@ -1,0 +1,52 @@
+﻿using MyApp.Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging;
+
+namespace MyApp.Infrastructure.Data
+{
+    /// <summary>
+    /// Another way to seed data use DbContext
+    /// </summary>
+    public class AppDbContextInitializer(AppDBContext context, ILoggerFactory logger)
+    {
+        private readonly AppDBContext _context = context;
+        private readonly ILogger _logger = logger.CreateLogger<AppDbContextInitializer>();
+
+        public async Task InitializeAsync()
+        {
+            try
+            {
+                await _context.Database.MigrateAsync();
+                await SeedMedicine();
+            }
+            catch (Exception exception)
+            {
+                _logger.LogError("Migration error {exception}", exception);
+                throw;
+            }
+        }
+
+        public async Task SeedMedicine()
+        {
+            await _context.Medicine.AddRangeAsync(
+            new List<User>{
+                new User
+                {
+                    UserName = "superAdmin",
+                    Email = "admin@gmail.com",
+                    Password = "P@ssw0rd".Hash(),
+                    Role = Role.Admin
+                },
+                new User
+                {
+                    UserName = "user",
+                    Email = "user@gmail.com",
+                    Password = "P@ssw0rd".Hash(),
+                    Role = Role.User
+                },
+                }
+            );
+            await _context.SaveChangesAsync();
+        }
+    }
+}

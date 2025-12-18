@@ -1,0 +1,31 @@
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using MyApp.Domain.Entities;
+using System.Reflection;
+
+namespace MyApp.Infrastructure.Data
+{
+    public class AppDBContext : DbContext
+    {
+        public AppDBContext(DbContextOptions<AppDBContext> options) : base(options) { }
+        public DbSet<Pharmacy> Pharmacies { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+            builder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+            // Uncomment and configure Identity tables if needed
+            // builder.Entity<IdentityUserClaim<Guid>>().ToTable("UserClaims");
+            // builder.Entity<IdentityUserLogin<Guid>>().ToTable("UserLogin").HasKey(l => new
+            // {
+            //     l.LoginProvider,
+            //     l.ProviderKey,
+            //     l.UserId
+            // });
+            // builder.Entity<IdentityRoleClaim<Guid>>().ToTable("RoleClaims");
+            // builder.Entity<IdentityUserToken<Guid>>().ToTable("UserTokens").HasKey(x => x.UserId);
+
+            builder.Seed();
+        }
+    }
+}
